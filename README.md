@@ -7,7 +7,7 @@
 module "cluster" {
   source  = "baltrano/cluster/ecs"
   version = "0.0.1"
-  name = "cluster_name"
+  name    = "cluster_name"
   containerInsights = "enabled"
 }
 ```
